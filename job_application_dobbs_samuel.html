@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning About Forms</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1><img src="img/applicationbannersm.jpg" width="1000" height="211" al="Feedback Banner"/></h1>
+            <nav class="pad">
+                <a href="#">Home</a>
+                <a href="#">Feedback</a>
+                <a href="#">About Us</a>
+            </nav>
+        </header>
+        <section class="pad">
+            <br>
+            <form method="post" action="feedback.php">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="fname">Full Name:</label>
+                        <input type="text" id="fname" name="fname">
+                    </p>
+                    <p>
+                        <label for="email">E-Mail:</label>
+                        <input type="email" id="email" name="email">
+                    </p>
+                    <p>
+                        <label for="telephone">Telephone Number:</label>
+                        <input type="tel" id="telephone" name="telephone">
+                    </p>
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" min="16" max="120">
+                    </p>
+                    
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Professional Information</legend>
+                    <p>
+                        <label for="position">Position Applying For:</label>
+                        <select name="position" id="position">
+                            <option value="">-- Select a Position --</option>
+                            <option value="manager">Manager</option>
+                            <option value="sales">Sales Associate</option>
+                            <option value="technician">Technician</option>
+                            <option value="customer_service">Customer Service</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="resume">Upload Resume:</label>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                    </p>
+                    <p>
+                        <label for="experience">Years of Experience:</label>
+                        <input type="number" id="experience" name="experience" min="0" max="100">
+                    </p>
+                    <p>What are your areas of expertise?</p>
+                    <input type="checkbox" id="communication" name="expertise" value="communication">
+                    <label for="communication">Communication</label>
+                    <input type="checkbox" id="leadership" name="expertise" value="leadership">
+                    <label for="leadership">Leadership</label>
+                    <input type="checkbox" id="customer_service" name="expertise" value="customer_service">
+                    <label for="customer_service">Customer Service</label>
+                    <input type="checkbox" id="technical_skills" name="expertise" value="technical_skills">
+                    <label for="technical_skills">Technical Skills</label>
+                    <p>
+                    <p>What is your work availability?</p>
+                    <input type="radio" id="full_time" name="availability" value="Full_Time">
+                    <label for="full_time">Full-Time</label>
+                    <input type="radio" id="part_time" name="availability" value="Part_Time">
+                    <label for="part_time">Part-Time</label>
+                    <input type="radio" id="internship" name="availability" value="Internship">
+                    <label for="internship">Internship</label>
+                    <input type="radio" id="seasonal" name="availability" value="Seasonal">
+                    <label for="seasonal">Seasonal</label>
+                    <p>What makes you a good fit for our company?</p>
+                    <textarea id="goodfit" name="goodfit" rows="5" cols="40" placeholder="Explain why you are a great fit for our company..."></textarea>
+                </fieldset>
+                <br>
+                <input type="submit" value="Submit Your Form">
+                <input type="reset">
+            </form>
+        </section>
+    </div>
+</body>
+</html>
